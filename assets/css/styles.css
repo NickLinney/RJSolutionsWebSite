@@ -103,8 +103,14 @@ a:hover {
 
 .nav-toggle {
   position: absolute;
-  opacity: 0;
-  pointer-events: none;
+  width: 1px;
+  height: 1px;
+  opacity: 0.01;
+}
+
+.nav-toggle:focus-visible + .navbar-brand .navbar-burger {
+  outline: 3px solid var(--rj-water);
+  outline-offset: 2px;
 }
 
 .site-navbar .navbar-burger {
